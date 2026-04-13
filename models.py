@@ -2,6 +2,13 @@ from customer import Customer
 from fooditem import FoodItem
 from menu import Menu
 from transaction import Transaction
+from recommendation_engine import RecommendationEngine
+
+engine = RecommendationEngine(menu)
+
+suggestions = engine.suggestItems(customer)
+
+print("Suggestions:", [item.name for item in suggestions])
 
 # Create menu
 menu = Menu()
